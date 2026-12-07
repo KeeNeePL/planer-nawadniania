@@ -1,0 +1,8 @@
+{
+  "note": "Orientacyjne wartości robocze typowych pomp ogrodowych, zebrane ręcznie; nie pochodzą z kart katalogowych. Do zastąpienia, gdy będzie źródło i właściciel (jak ceny, ADR-0022).",
+  "pumps": [
+    { "id": "ogrodowa-600", "name": "Pompa ogrodowa ok. 600 W", "flowLpm": 30, "pressureBar": 2.5 },
+    { "id": "ogrodowa-1000", "name": "Pompa ogrodowa ok. 1000 W", "flowLpm": 45, "pressureBar": 3.5 },
+    { "id": "hydrofor-1300", "name": "Hydrofor ok. 1300 W", "flowLpm": 55, "pressureBar": 4.0 }
+  ]
+}
